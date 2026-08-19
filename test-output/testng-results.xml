@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-18T16:34:16 IST" name="Default suite" finished-at="2026-08-18T16:34:35 IST" duration-ms="18600">
+    <groups>
+    </groups>
+    <test started-at="2026-08-18T16:34:16 IST" name="Default test" finished-at="2026-08-18T16:34:35 IST" duration-ms="18600">
+      <class name="tests.SocialMediaTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:16 IST" name="setUp" finished-at="2026-08-18T16:34:18 IST" duration-ms="1909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:18 IST" name="setupPage" finished-at="2026-08-18T16:34:21 IST" duration-ms="2545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyWhatsappRedirection()[pri:1, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:21 IST" name="verifyWhatsappRedirection" description="SOC_001 - Verify WhatsApp redirection and message configuration" finished-at="2026-08-18T16:34:25 IST" duration-ms="4460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhatsappRedirection -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:25 IST" name="setupPage" finished-at="2026-08-18T16:34:25 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyInstagramRedirection()[pri:2, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:25 IST" name="verifyInstagramRedirection" description="SOC_002 - Verify Instagram redirection and profile page" finished-at="2026-08-18T16:34:29 IST" duration-ms="3934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInstagramRedirection -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:29 IST" name="setupPage" finished-at="2026-08-18T16:34:30 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPinterestRedirection()[pri:3, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:30 IST" name="verifyPinterestRedirection" description="SOC_003 - Verify Pinterest redirection and profile page" finished-at="2026-08-18T16:34:35 IST" duration-ms="4857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPinterestRedirection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SocialMediaTests@13c9d689]" started-at="2026-08-18T16:34:35 IST" name="tearDown" finished-at="2026-08-18T16:34:35 IST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SocialMediaTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
