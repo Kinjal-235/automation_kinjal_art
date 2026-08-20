@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="181" passed="180" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-20T14:20:00 IST" name="Kinjal Art Automation Suite" finished-at="2026-08-20T14:30:03 IST" duration-ms="603187">
+    <groups>
+    </groups>
+    <test started-at="2026-08-20T14:20:00 IST" name="All Test Suites" finished-at="2026-08-20T14:30:03 IST" duration-ms="603187">
+      <class name="tests.NavigationE2ETests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NavigationE2ETests@37883b97]" started-at="2026-08-20T14:29:21 IST" name="setUp" finished-at="2026-08-20T14:29:22 IST" duration-ms="1063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPages()[pri:0, instance:tests.NavigationE2ETests@37883b97]" started-at="2026-08-20T14:29:22 IST" name="setupPages" finished-at="2026-08-20T14:29:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPages -->
+        <test-method signature="verifyNavigationEndToEndFlow()[pri:1, instance:tests.NavigationE2ETests@37883b97]" started-at="2026-08-20T14:29:22 IST" name="verifyNavigationEndToEndFlow" description="End-to-End: Navigate and Verify Artwork Details" finished-at="2026-08-20T14:29:34 IST" duration-ms="12392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationEndToEndFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationE2ETests@37883b97]" started-at="2026-08-20T14:29:34 IST" name="tearDown" finished-at="2026-08-20T14:29:35 IST" duration-ms="616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NavigationE2ETests -->
+      <class name="tests.SocialMediaTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:33 IST" name="setUp" finished-at="2026-08-20T14:27:34 IST" duration-ms="1109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:34 IST" name="setupPage" finished-at="2026-08-20T14:27:37 IST" duration-ms="2790" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyWhatsappRedirection()[pri:1, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:37 IST" name="verifyWhatsappRedirection" description="SOC_001 - Verify WhatsApp redirection and message configuration" finished-at="2026-08-20T14:27:41 IST" duration-ms="4080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhatsappRedirection -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:41 IST" name="setupPage" finished-at="2026-08-20T14:27:41 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyInstagramRedirection()[pri:2, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:41 IST" name="verifyInstagramRedirection" description="SOC_002 - Verify Instagram redirection and profile page" finished-at="2026-08-20T14:27:45 IST" duration-ms="4170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInstagramRedirection -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:45 IST" name="setupPage" finished-at="2026-08-20T14:27:46 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPinterestRedirection()[pri:3, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:46 IST" name="verifyPinterestRedirection" description="SOC_003 - Verify Pinterest redirection and profile page" finished-at="2026-08-20T14:27:50 IST" duration-ms="4711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPinterestRedirection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SocialMediaTests@37271612]" started-at="2026-08-20T14:27:50 IST" name="tearDown" finished-at="2026-08-20T14:27:51 IST" duration-ms="620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SocialMediaTests -->
+      <class name="tests.NavigationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:29 IST" name="setUp" finished-at="2026-08-20T14:20:31 IST" duration-ms="1857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:31 IST" name="setupPage" finished-at="2026-08-20T14:20:31 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyLogoNavigation()[pri:1, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:31 IST" name="verifyLogoNavigation" description="NAV_001 &amp; NAV_002 - Click Kinjal&#039;s Art logo &amp; Verify logo redirects to Home" finished-at="2026-08-20T14:20:35 IST" duration-ms="4083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoNavigation -->
+        <test-method signature="verifyAllArtworksNavigation()[pri:2, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:35 IST" name="verifyAllArtworksNavigation" description="NAV_003 &amp; NAV_004 - Click All Artworks &amp; Verify All Artworks page opens" finished-at="2026-08-20T14:20:37 IST" duration-ms="2145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllArtworksNavigation -->
+        <test-method signature="verifyPaintingsNavigation()[pri:3, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:37 IST" name="verifyPaintingsNavigation" description="NAV_005 &amp; NAV_006 - Click Paintings &amp; Verify Paintings page opens" finished-at="2026-08-20T14:20:40 IST" duration-ms="2859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPaintingsNavigation -->
+        <test-method signature="verifyDrawingsNavigation()[pri:4, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:40 IST" name="verifyDrawingsNavigation" description="NAV_007 &amp; NAV_008 - Click Drawings &amp; Verify Drawings page opens" finished-at="2026-08-20T14:20:42 IST" duration-ms="2374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDrawingsNavigation -->
+        <test-method signature="verifyCraftsNavigation()[pri:5, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:42 IST" name="verifyCraftsNavigation" description="NAV_009 &amp; NAV_010 - Click Crafts &amp; Verify Crafts page opens" finished-at="2026-08-20T14:20:45 IST" duration-ms="2321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCraftsNavigation -->
+        <test-method signature="verifyExploreCollectionNavigation()[pri:6, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:45 IST" name="verifyExploreCollectionNavigation" description="NAV_011 &amp; NAV_012 - Click Explore Collection &amp; Verify Explore Collection opens correct page" finished-at="2026-08-20T14:20:48 IST" duration-ms="2873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExploreCollectionNavigation -->
+        <test-method signature="verifyStartSellingNavigation()[pri:7, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:48 IST" name="verifyStartSellingNavigation" description="NAV_013 &amp; NAV_014 - Click Start Selling &amp; Verify Start Selling page" finished-at="2026-08-20T14:20:50 IST" duration-ms="2638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStartSellingNavigation -->
+        <test-method signature="verifyAllLinksHaveValidHref()[pri:8, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:50 IST" name="verifyAllLinksHaveValidHref" description="NAV_015 - Verify all navigation links have valid href" finished-at="2026-08-20T14:20:51 IST" duration-ms="1321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllLinksHaveValidHref -->
+        <test-method signature="verifyNavigationAfterRefresh()[pri:9, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:51 IST" name="verifyNavigationAfterRefresh" description="NAV_016 - Verify navigation after browser refresh" finished-at="2026-08-20T14:20:54 IST" duration-ms="2011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationAfterRefresh -->
+        <test-method signature="verifyBrowserHistoryButtons()[pri:10, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:54 IST" name="verifyBrowserHistoryButtons" description="NAV_017 &amp; NAV_018 - Verify browser Back button &amp; Forward button" finished-at="2026-08-20T14:20:58 IST" duration-ms="4461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBrowserHistoryButtons -->
+        <test-method signature="verifyDashboardLinkInProfileMenu()[pri:11, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:20:58 IST" name="verifyDashboardLinkInProfileMenu" description="NAV_019 - Verify Dashboard link in User Profile menu" finished-at="2026-08-20T14:21:20 IST" duration-ms="21612" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Dashboard link is not displayed in the User Profile menu. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Dashboard link is not displayed in the User Profile menu. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.NavigationTests.verifyDashboardLinkInProfileMenu(NavigationTests.java:145)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashboardLinkInProfileMenu -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavigationTests@445b295b]" started-at="2026-08-20T14:21:20 IST" name="tearDown" finished-at="2026-08-20T14:21:20 IST" duration-ms="546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NavigationTests -->
+      <class name="tests.FooterTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:27:51 IST" name="setUp" finished-at="2026-08-20T14:27:52 IST" duration-ms="1127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:27:52 IST" name="setupPage" finished-at="2026-08-20T14:27:57 IST" duration-ms="4760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyFooterDisplayed()[pri:1, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:27:57 IST" name="verifyFooterDisplayed" description="FOOT_001 - Verify footer displayed" finished-at="2026-08-20T14:27:58 IST" duration-ms="774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFooterDisplayed -->
+        <test-method signature="verifyAllArtworksLink()[pri:2, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:27:58 IST" name="verifyAllArtworksLink" description="FOOT_002 - Verify All Artworks link" finished-at="2026-08-20T14:27:58 IST" duration-ms="640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllArtworksLink -->
+        <test-method signature="verifyPaintingsLink()[pri:3, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:27:58 IST" name="verifyPaintingsLink" description="FOOT_003 - Verify Paintings link" finished-at="2026-08-20T14:27:59 IST" duration-ms="599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPaintingsLink -->
+        <test-method signature="verifyDrawingsLink()[pri:4, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:27:59 IST" name="verifyDrawingsLink" description="FOOT_004 - Verify Drawings link" finished-at="2026-08-20T14:28:00 IST" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDrawingsLink -->
+        <test-method signature="verifyCraftsLink()[pri:5, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:00 IST" name="verifyCraftsLink" description="FOOT_005 - Verify Crafts link" finished-at="2026-08-20T14:28:00 IST" duration-ms="587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCraftsLink -->
+        <test-method signature="verifyEmailText()[pri:6, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:00 IST" name="verifyEmailText" description="FOOT_006 - Verify email" finished-at="2026-08-20T14:28:01 IST" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailText -->
+        <test-method signature="verifyWhatsappText()[pri:7, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:01 IST" name="verifyWhatsappText" description="FOOT_007 - Verify WhatsApp" finished-at="2026-08-20T14:28:01 IST" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhatsappText -->
+        <test-method signature="verifyLocationText()[pri:8, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:01 IST" name="verifyLocationText" description="FOOT_008 - Verify location" finished-at="2026-08-20T14:28:02 IST" duration-ms="572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLocationText -->
+        <test-method signature="verifyCopyright()[pri:9, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:02 IST" name="verifyCopyright" description="FOOT_009 - Verify copyright" finished-at="2026-08-20T14:28:03 IST" duration-ms="608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCopyright -->
+        <test-method signature="verifyBackToTop()[pri:10, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:03 IST" name="verifyBackToTop" description="FOOT_010 - Verify Back to Top" finished-at="2026-08-20T14:28:06 IST" duration-ms="3890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBackToTop -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FooterTests@ed7f8b4]" started-at="2026-08-20T14:28:06 IST" name="tearDown" finished-at="2026-08-20T14:28:07 IST" duration-ms="837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FooterTests -->
+      <class name="tests.ArtworksTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:21:58 IST" name="setUp" finished-at="2026-08-20T14:22:00 IST" duration-ms="1298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:00 IST" name="setupPage" finished-at="2026-08-20T14:22:01 IST" duration-ms="1587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPageLoads()[pri:1, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:01 IST" name="verifyPageLoads" description="ART_001 - Verify All Artworks page loads" finished-at="2026-08-20T14:22:01 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageLoads -->
+        <test-method signature="verifyPageTitle()[pri:2, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:01 IST" name="verifyPageTitle" description="ART_002 - Verify page title" finished-at="2026-08-20T14:22:01 IST" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyArtworkCards()[pri:3, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:01 IST" name="verifyArtworkCards" description="ART_003 - Verify artwork cards" finished-at="2026-08-20T14:22:02 IST" duration-ms="716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCards -->
+        <test-method signature="verifyArtworkImages()[pri:4, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:02 IST" name="verifyArtworkImages" description="ART_004 - Verify artwork image" finished-at="2026-08-20T14:22:03 IST" duration-ms="386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkImages -->
+        <test-method signature="verifyArtworkName()[pri:5, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:03 IST" name="verifyArtworkName" description="ART_005 - Verify artwork name" finished-at="2026-08-20T14:22:03 IST" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkName -->
+        <test-method signature="verifyArtistName()[pri:6, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:03 IST" name="verifyArtistName" description="ART_006 - Verify artist name" finished-at="2026-08-20T14:22:04 IST" duration-ms="689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyArtworkPrice()[pri:7, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:04 IST" name="verifyArtworkPrice" description="ART_007 - Verify artwork price" finished-at="2026-08-20T14:22:05 IST" duration-ms="1403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkPrice -->
+        <test-method signature="verifyArtworkCategory()[pri:8, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:05 IST" name="verifyArtworkCategory" description="ART_008 - Verify category" finished-at="2026-08-20T14:22:06 IST" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCategory -->
+        <test-method signature="verifyWishlistIcon()[pri:9, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:06 IST" name="verifyWishlistIcon" description="ART_009 - Verify wishlist icon" finished-at="2026-08-20T14:22:07 IST" duration-ms="617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistIcon -->
+        <test-method signature="verifyMultipleArtworks()[pri:10, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:07 IST" name="verifyMultipleArtworks" description="ART_012 - Verify multiple artworks" finished-at="2026-08-20T14:22:07 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleArtworks -->
+        <test-method signature="verifyArtworkCount()[pri:11, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:07 IST" name="verifyArtworkCount" description="ART_013 - Verify artwork count" finished-at="2026-08-20T14:22:08 IST" duration-ms="772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCount -->
+        <test-method signature="verifyViewAllFunctionality()[pri:12, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:08 IST" name="verifyViewAllFunctionality" description="ART_014 - Verify View All functionality" finished-at="2026-08-20T14:22:08 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyViewAllFunctionality -->
+        <test-method signature="verifyPagination()[pri:13, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:08 IST" name="verifyPagination" description="ART_015 - Verify pagination/load-more if available" finished-at="2026-08-20T14:22:18 IST" duration-ms="10084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPagination -->
+        <test-method signature="verifyNoDuplicateArtworks()[pri:14, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:18 IST" name="verifyNoDuplicateArtworks" description="ART_016 - Verify no duplicate artwork unexpectedly displayed" finished-at="2026-08-20T14:22:19 IST" duration-ms="1072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoDuplicateArtworks -->
+        <test-method signature="verifyAllImagesLoaded()[pri:15, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:19 IST" name="verifyAllImagesLoaded" description="ART_017 - Verify image loading" finished-at="2026-08-20T14:22:29 IST" duration-ms="9750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllImagesLoaded -->
+        <test-method signature="verifyNoBrokenImages()[pri:16, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:29 IST" name="verifyNoBrokenImages" description="ART_018 - Verify broken image is not displayed" finished-at="2026-08-20T14:22:33 IST" duration-ms="4301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoBrokenImages -->
+        <test-method signature="verifyArtworkClickAndDetails()[pri:17, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:33 IST" name="verifyArtworkClickAndDetails" description="ART_010 &amp; ART_011 - Click artwork card &amp; Verify Product Details page" finished-at="2026-08-20T14:22:35 IST" duration-ms="2190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkClickAndDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ArtworksTests@757277dc]" started-at="2026-08-20T14:22:35 IST" name="tearDown" finished-at="2026-08-20T14:22:36 IST" duration-ms="750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ArtworksTests -->
+      <class name="tests.ResponsiveTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:07 IST" name="setUp" finished-at="2026-08-20T14:28:08 IST" duration-ms="1164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:08 IST" name="setupPage" finished-at="2026-08-20T14:28:11 IST" duration-ms="2784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyLayoutAcrossViewports(java.lang.String,int,int)[pri:1, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:11 IST" name="verifyLayoutAcrossViewports" description="RESP_001 to RESP_014 - Verify layout and components across multiple viewports" data-provider="viewportSizes" finished-at="2026-08-20T14:28:20 IST" duration-ms="8299" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Desktop 1920x1080]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1920]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1080]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLayoutAcrossViewports -->
+        <test-method signature="verifyLayoutAcrossViewports(java.lang.String,int,int)[pri:1, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:20 IST" name="verifyLayoutAcrossViewports" description="RESP_001 to RESP_014 - Verify layout and components across multiple viewports" data-provider="viewportSizes" finished-at="2026-08-20T14:28:28 IST" duration-ms="8266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Desktop 1366x768]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1366]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[768]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLayoutAcrossViewports -->
+        <test-method signature="verifyLayoutAcrossViewports(java.lang.String,int,int)[pri:1, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:28 IST" name="verifyLayoutAcrossViewports" description="RESP_001 to RESP_014 - Verify layout and components across multiple viewports" data-provider="viewportSizes" finished-at="2026-08-20T14:28:36 IST" duration-ms="7970" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tablet 768x1024]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[768]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLayoutAcrossViewports -->
+        <test-method signature="verifyLayoutAcrossViewports(java.lang.String,int,int)[pri:1, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:36 IST" name="verifyLayoutAcrossViewports" description="RESP_001 to RESP_014 - Verify layout and components across multiple viewports" data-provider="viewportSizes" finished-at="2026-08-20T14:28:44 IST" duration-ms="8187" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mobile 390x844]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[390]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[844]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLayoutAcrossViewports -->
+        <test-method signature="verifyButtonsAccessibleOnMobile()[pri:2, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:44 IST" name="verifyButtonsAccessibleOnMobile" description="RESP_015 - Verify buttons accessible on mobile" finished-at="2026-08-20T14:28:55 IST" duration-ms="11124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyButtonsAccessibleOnMobile -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ResponsiveTests@4c309d4d]" started-at="2026-08-20T14:28:55 IST" name="tearDown" finished-at="2026-08-20T14:28:56 IST" duration-ms="704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ResponsiveTests -->
+      <class name="tests.HomePageTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:00 IST" name="setUp" finished-at="2026-08-20T14:20:04 IST" duration-ms="3739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:04 IST" name="setupPage" finished-at="2026-08-20T14:20:08 IST" duration-ms="4366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyArtistNames()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:08 IST" name="verifyArtistNames" description="HOME_016 - Verify artist names" finished-at="2026-08-20T14:20:09 IST" duration-ms="374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistNames -->
+        <test-method signature="verifyBackToTop()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:09 IST" name="verifyBackToTop" description="HOME_029 - Verify Back to Top" finished-at="2026-08-20T14:20:13 IST" duration-ms="4235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBackToTop -->
+        <test-method signature="verifyCraftsBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:13 IST" name="verifyCraftsBtn" description="HOME_011 - Verify Crafts button" finished-at="2026-08-20T14:20:14 IST" duration-ms="586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCraftsBtn -->
+        <test-method signature="verifyDescription()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:14 IST" name="verifyDescription" description="HOME_007 - Verify homepage description" finished-at="2026-08-20T14:20:14 IST" duration-ms="585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDescription -->
+        <test-method signature="verifyDrawingsBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:14 IST" name="verifyDrawingsBtn" description="HOME_009 - Verify Drawings button" finished-at="2026-08-20T14:20:15 IST" duration-ms="579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDrawingsBtn -->
+        <test-method signature="verifyExploreCollectionBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:15 IST" name="verifyExploreCollectionBtn" description="HOME_008 - Verify Explore Collection button" finished-at="2026-08-20T14:20:15 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExploreCollectionBtn -->
+        <test-method signature="verifyFaqSection()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:15 IST" name="verifyFaqSection" description="HOME_022 - Verify FAQ section" finished-at="2026-08-20T14:20:16 IST" duration-ms="616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFaqSection -->
+        <test-method signature="verifyFooter()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:16 IST" name="verifyFooter" description="HOME_028 - Verify footer" finished-at="2026-08-20T14:20:17 IST" duration-ms="694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFooter -->
+        <test-method signature="verifyFreshCreationsSection()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:17 IST" name="verifyFreshCreationsSection" description="HOME_012 - Verify Fresh Creations section" finished-at="2026-08-20T14:20:17 IST" duration-ms="674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFreshCreationsSection -->
+        <test-method signature="verifyHomepageLoads()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:17 IST" name="verifyHomepageLoads" description="HOME_001 - Verify homepage loads successfully" finished-at="2026-08-20T14:20:17 IST" duration-ms="123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomepageLoads -->
+        <test-method signature="verifyHomepageURL()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:17 IST" name="verifyHomepageURL" description="HOME_002 - Verify homepage URL" finished-at="2026-08-20T14:20:17 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomepageURL -->
+        <test-method signature="verifyLogoClickable()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:17 IST" name="verifyLogoClickable" description="HOME_005 - Verify logo is clickable" finished-at="2026-08-20T14:20:18 IST" duration-ms="324" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoClickable -->
+        <test-method signature="verifyLogoDisplayed()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:18 IST" name="verifyLogoDisplayed" description="HOME_004 - Verify Kinjal&#039;s Art logo is displayed" finished-at="2026-08-20T14:20:18 IST" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoDisplayed -->
+        <test-method signature="verifyLovedByCollectorsSection()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:18 IST" name="verifyLovedByCollectorsSection" description="HOME_020 - Verify Loved by Collectors section" finished-at="2026-08-20T14:20:20 IST" duration-ms="1093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLovedByCollectorsSection -->
+        <test-method signature="verifyMainHeading()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:20 IST" name="verifyMainHeading" description="HOME_006 - Verify main heading is displayed" finished-at="2026-08-20T14:20:21 IST" duration-ms="922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainHeading -->
+        <test-method signature="verifyNewsletterEmail()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:21 IST" name="verifyNewsletterEmail" description="HOME_026 - Verify newsletter email field" finished-at="2026-08-20T14:20:21 IST" duration-ms="700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewsletterEmail -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:21 IST" name="verifyPageTitle" description="HOME_003 - Verify page title" finished-at="2026-08-20T14:20:21 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyPaintingsBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:21 IST" name="verifyPaintingsBtn" description="HOME_010 - Verify Paintings button" finished-at="2026-08-20T14:20:22 IST" duration-ms="712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPaintingsBtn -->
+        <test-method signature="verifyProductImages()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:22 IST" name="verifyProductImages" description="HOME_014 - Verify product images" finished-at="2026-08-20T14:20:22 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductImages -->
+        <test-method signature="verifyProductNames()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:22 IST" name="verifyProductNames" description="HOME_015 - Verify product names" finished-at="2026-08-20T14:20:23 IST" duration-ms="631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductNames -->
+        <test-method signature="verifyProductPrices()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:23 IST" name="verifyProductPrices" description="HOME_017 - Verify product prices" finished-at="2026-08-20T14:20:23 IST" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPrices -->
+        <test-method signature="verifyProductsDisplayed()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:23 IST" name="verifyProductsDisplayed" description="HOME_013 - Verify Fresh Creations products are displayed" finished-at="2026-08-20T14:20:24 IST" duration-ms="603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsDisplayed -->
+        <test-method signature="verifyStartSellingBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:24 IST" name="verifyStartSellingBtn" description="HOME_024 - Verify Start Selling button" finished-at="2026-08-20T14:20:25 IST" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStartSellingBtn -->
+        <test-method signature="verifyStartSellingSection()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:25 IST" name="verifyStartSellingSection" description="HOME_023 - Verify Start Selling section" finished-at="2026-08-20T14:20:25 IST" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStartSellingSection -->
+        <test-method signature="verifyStayUpdatedSection()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:25 IST" name="verifyStayUpdatedSection" description="HOME_025 - Verify Stay Updated section" finished-at="2026-08-20T14:20:26 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStayUpdatedSection -->
+        <test-method signature="verifySubscribeBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:26 IST" name="verifySubscribeBtn" description="HOME_027 - Verify Subscribe button" finished-at="2026-08-20T14:20:27 IST" duration-ms="658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubscribeBtn -->
+        <test-method signature="verifyTestimonials()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:27 IST" name="verifyTestimonials" description="HOME_021 - Verify testimonials" finished-at="2026-08-20T14:20:27 IST" duration-ms="627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTestimonials -->
+        <test-method signature="verifyViewAllBtn()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:27 IST" name="verifyViewAllBtn" description="HOME_019 - Verify View All button" finished-at="2026-08-20T14:20:28 IST" duration-ms="627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyViewAllBtn -->
+        <test-method signature="verifyWishlistIcons()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:28 IST" name="verifyWishlistIcons" description="HOME_018 - Verify wishlist icons" finished-at="2026-08-20T14:20:29 IST" duration-ms="655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistIcons -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTests@7ee8290b]" started-at="2026-08-20T14:20:29 IST" name="tearDown" finished-at="2026-08-20T14:20:29 IST" duration-ms="449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTests -->
+      <class name="tests.CraftsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:04 IST" name="setUp" finished-at="2026-08-20T14:23:06 IST" duration-ms="1358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:06 IST" name="setupPage" finished-at="2026-08-20T14:23:13 IST" duration-ms="7830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPageLoads()[pri:1, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:13 IST" name="verifyPageLoads" description="CRAFT_001 - Verify Crafts page loads" finished-at="2026-08-20T14:23:14 IST" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageLoads -->
+        <test-method signature="verifyArtworkCards()[pri:2, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:14 IST" name="verifyArtworkCards" description="CRAFT_002 - Verify craft cards" finished-at="2026-08-20T14:23:15 IST" duration-ms="920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCards -->
+        <test-method signature="verifyArtworkImages()[pri:3, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:15 IST" name="verifyArtworkImages" description="CRAFT_003 &amp; CRAFT_011 - Verify craft image &amp; Verify image loading" finished-at="2026-08-20T14:23:18 IST" duration-ms="2987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkImages -->
+        <test-method signature="verifyArtworkName()[pri:4, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:18 IST" name="verifyArtworkName" description="CRAFT_004 - Verify craft name" finished-at="2026-08-20T14:23:18 IST" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkName -->
+        <test-method signature="verifyArtistName()[pri:5, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:18 IST" name="verifyArtistName" description="CRAFT_005 - Verify artist name" finished-at="2026-08-20T14:23:19 IST" duration-ms="843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyArtworkPrice()[pri:6, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:19 IST" name="verifyArtworkPrice" description="CRAFT_006 - Verify craft price" finished-at="2026-08-20T14:23:20 IST" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkPrice -->
+        <test-method signature="verifyWishlistIcon()[pri:7, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:20 IST" name="verifyWishlistIcon" description="CRAFT_007 - Verify wishlist" finished-at="2026-08-20T14:23:21 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistIcon -->
+        <test-method signature="verifyOnlyCraftsDisplayed()[pri:8, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:21 IST" name="verifyOnlyCraftsDisplayed" description="CRAFT_010 - Verify only craft products displayed" finished-at="2026-08-20T14:23:22 IST" duration-ms="899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOnlyCraftsDisplayed -->
+        <test-method signature="verifyArtworkClickAndDetails()[pri:9, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:22 IST" name="verifyArtworkClickAndDetails" description="CRAFT_008 &amp; CRAFT_009 - Click craft &amp; Verify Product Details" finished-at="2026-08-20T14:23:25 IST" duration-ms="3227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkClickAndDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CraftsTests@6aaceffd]" started-at="2026-08-20T14:23:25 IST" name="tearDown" finished-at="2026-08-20T14:23:27 IST" duration-ms="1812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CraftsTests -->
+      <class name="tests.WishlistE2ETests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.WishlistE2ETests@38102d01]" started-at="2026-08-20T14:28:56 IST" name="setUp" finished-at="2026-08-20T14:28:57 IST" duration-ms="1209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPages()[pri:0, instance:tests.WishlistE2ETests@38102d01]" started-at="2026-08-20T14:28:57 IST" name="setupPages" finished-at="2026-08-20T14:28:57 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPages -->
+        <test-method signature="verifyWishlistEndToEndFlow()[pri:1, instance:tests.WishlistE2ETests@38102d01]" started-at="2026-08-20T14:28:57 IST" name="verifyWishlistEndToEndFlow" description="End-to-End: Add to Wishlist and Remove" finished-at="2026-08-20T14:29:21 IST" duration-ms="23489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistEndToEndFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.WishlistE2ETests@38102d01]" started-at="2026-08-20T14:29:21 IST" name="tearDown" finished-at="2026-08-20T14:29:21 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.WishlistE2ETests -->
+      <class name="tests.FreshCreationsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:44 IST" name="setUp" finished-at="2026-08-20T14:21:46 IST" duration-ms="1595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:46 IST" name="setupPage" finished-at="2026-08-20T14:21:49 IST" duration-ms="3244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyFreshCreationsHeading()[pri:1, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:49 IST" name="verifyFreshCreationsHeading" description="FRESH_001 - Verify Fresh Creations heading" finished-at="2026-08-20T14:21:50 IST" duration-ms="873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFreshCreationsHeading -->
+        <test-method signature="verifyProductCards()[pri:2, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:50 IST" name="verifyProductCards" description="FRESH_002 - Verify product cards" finished-at="2026-08-20T14:21:51 IST" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductCards -->
+        <test-method signature="verifyBottelDecoration()[pri:3, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:51 IST" name="verifyBottelDecoration" description="FRESH_003 - Verify Bottel Decoration" finished-at="2026-08-20T14:21:51 IST" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBottelDecoration -->
+        <test-method signature="verifyMirrorWork()[pri:4, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:51 IST" name="verifyMirrorWork" description="FRESH_004 - Verify Mirror Work" finished-at="2026-08-20T14:21:52 IST" duration-ms="600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMirrorWork -->
+        <test-method signature="verifyPencilSketch()[pri:5, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:52 IST" name="verifyPencilSketch" description="FRESH_005 - Verify Pencil Sketch" finished-at="2026-08-20T14:21:53 IST" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPencilSketch -->
+        <test-method signature="verifyProductCategory()[pri:6, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:53 IST" name="verifyProductCategory" description="FRESH_006 - Verify product category" finished-at="2026-08-20T14:21:53 IST" duration-ms="597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductCategory -->
+        <test-method signature="verifyArtistName()[pri:7, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:53 IST" name="verifyArtistName" description="FRESH_007 - Verify artist" finished-at="2026-08-20T14:21:54 IST" duration-ms="571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyPrice()[pri:8, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:54 IST" name="verifyPrice" description="FRESH_008 - Verify price" finished-at="2026-08-20T14:21:54 IST" duration-ms="563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPrice -->
+        <test-method signature="verifyWishlistIcon()[pri:9, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:54 IST" name="verifyWishlistIcon" description="FRESH_009 - Verify wishlist icon" finished-at="2026-08-20T14:21:55 IST" duration-ms="555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistIcon -->
+        <test-method signature="verifyViewAllBtn()[pri:10, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:55 IST" name="verifyViewAllBtn" description="FRESH_012 - Verify View All" finished-at="2026-08-20T14:21:55 IST" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyViewAllBtn -->
+        <test-method signature="verifyClickProductAndDetails()[pri:11, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:55 IST" name="verifyClickProductAndDetails" description="FRESH_010 &amp; FRESH_011 - Click product &amp; Verify product details" finished-at="2026-08-20T14:21:58 IST" duration-ms="2291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyClickProductAndDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FreshCreationsTests@5c671d7f]" started-at="2026-08-20T14:21:58 IST" name="tearDown" finished-at="2026-08-20T14:21:58 IST" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FreshCreationsTests -->
+      <class name="tests.NewsletterTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:12 IST" name="setUp" finished-at="2026-08-20T14:24:13 IST" duration-ms="1441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:13 IST" name="setupPage" finished-at="2026-08-20T14:24:17 IST" duration-ms="4197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyUppercaseSubscription()[pri:1, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:17 IST" name="verifyUppercaseSubscription" description="NEWS_001 - Subscribe using uppercase email" finished-at="2026-08-20T14:24:31 IST" duration-ms="13487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUppercaseSubscription -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:31 IST" name="setupPage" finished-at="2026-08-20T14:24:31 IST" duration-ms="406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyBlankEmail()[pri:2, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:31 IST" name="verifyBlankEmail" description="NEWS_002 - Blank email" finished-at="2026-08-20T14:24:43 IST" duration-ms="12188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBlankEmail -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:43 IST" name="setupPage" finished-at="2026-08-20T14:24:44 IST" duration-ms="457" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyInvalidEmail()[pri:3, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:44 IST" name="verifyInvalidEmail" description="NEWS_003 - Invalid email" finished-at="2026-08-20T14:24:56 IST" duration-ms="12134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidEmail -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:56 IST" name="setupPage" finished-at="2026-08-20T14:24:56 IST" duration-ms="653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyMissingAtSymbol()[pri:4, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:24:56 IST" name="verifyMissingAtSymbol" description="NEWS_004 - Missing @" finished-at="2026-08-20T14:25:09 IST" duration-ms="12266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMissingAtSymbol -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:09 IST" name="setupPage" finished-at="2026-08-20T14:25:10 IST" duration-ms="1095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyMissingDomain()[pri:5, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:10 IST" name="verifyMissingDomain" description="NEWS_005 - Missing domain" finished-at="2026-08-20T14:25:22 IST" duration-ms="12614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMissingDomain -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:22 IST" name="setupPage" finished-at="2026-08-20T14:25:23 IST" duration-ms="946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyMissingUsername()[pri:6, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:23 IST" name="verifyMissingUsername" description="NEWS_006 - Missing username" finished-at="2026-08-20T14:25:36 IST" duration-ms="12669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMissingUsername -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:36 IST" name="setupPage" finished-at="2026-08-20T14:25:37 IST" duration-ms="476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifySpacesInEmail()[pri:7, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:37 IST" name="verifySpacesInEmail" description="NEWS_007 - Spaces in email" finished-at="2026-08-20T14:25:51 IST" duration-ms="14318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySpacesInEmail -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:51 IST" name="setupPage" finished-at="2026-08-20T14:25:51 IST" duration-ms="439" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifySpecialCharacters()[pri:8, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:25:51 IST" name="verifySpecialCharacters" description="NEWS_008 - Special characters" finished-at="2026-08-20T14:26:04 IST" duration-ms="12180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySpecialCharacters -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:04 IST" name="setupPage" finished-at="2026-08-20T14:26:04 IST" duration-ms="414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyVeryLongEmail()[pri:9, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:04 IST" name="verifyVeryLongEmail" description="NEWS_009 - Very long email" finished-at="2026-08-20T14:26:17 IST" duration-ms="12634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyVeryLongEmail -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:17 IST" name="setupPage" finished-at="2026-08-20T14:26:17 IST" duration-ms="425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifySqlInjection()[pri:10, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:17 IST" name="verifySqlInjection" description="NEWS_010 - SQL injection string" finished-at="2026-08-20T14:26:29 IST" duration-ms="12296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySqlInjection -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:29 IST" name="setupPage" finished-at="2026-08-20T14:26:30 IST" duration-ms="876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyXssString()[pri:11, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:30 IST" name="verifyXssString" description="NEWS_011 - XSS string" finished-at="2026-08-20T14:26:42 IST" duration-ms="12193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyXssString -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:42 IST" name="setupPage" finished-at="2026-08-20T14:26:43 IST" duration-ms="708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyLeadingTrailingSpaces()[pri:12, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:43 IST" name="verifyLeadingTrailingSpaces" description="NEWS_012 - Leading/trailing spaces" finished-at="2026-08-20T14:26:56 IST" duration-ms="12737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLeadingTrailingSpaces -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NewsletterTests@10aa41f2]" started-at="2026-08-20T14:26:56 IST" name="tearDown" finished-at="2026-08-20T14:26:56 IST" duration-ms="320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NewsletterTests -->
+      <class name="tests.DrawingsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:49 IST" name="setUp" finished-at="2026-08-20T14:22:51 IST" duration-ms="1290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:51 IST" name="setupPage" finished-at="2026-08-20T14:22:55 IST" duration-ms="4145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPageLoads()[pri:1, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:55 IST" name="verifyPageLoads" description="DRAW_001 - Verify Drawings page loads" finished-at="2026-08-20T14:22:55 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageLoads -->
+        <test-method signature="verifyArtworkCards()[pri:2, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:55 IST" name="verifyArtworkCards" description="DRAW_002 - Verify drawing cards" finished-at="2026-08-20T14:22:56 IST" duration-ms="765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCards -->
+        <test-method signature="verifyArtworkImages()[pri:3, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:56 IST" name="verifyArtworkImages" description="DRAW_003 &amp; DRAW_011 - Verify drawing image &amp; Verify image loading" finished-at="2026-08-20T14:22:58 IST" duration-ms="2826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkImages -->
+        <test-method signature="verifyArtworkName()[pri:4, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:58 IST" name="verifyArtworkName" description="DRAW_004 - Verify drawing name" finished-at="2026-08-20T14:22:59 IST" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkName -->
+        <test-method signature="verifyArtistName()[pri:5, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:22:59 IST" name="verifyArtistName" description="DRAW_005 - Verify artist name" finished-at="2026-08-20T14:23:00 IST" duration-ms="585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyArtworkPrice()[pri:6, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:23:00 IST" name="verifyArtworkPrice" description="DRAW_006 - Verify drawing price" finished-at="2026-08-20T14:23:00 IST" duration-ms="605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkPrice -->
+        <test-method signature="verifyWishlistIcon()[pri:7, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:23:00 IST" name="verifyWishlistIcon" description="DRAW_007 - Verify wishlist" finished-at="2026-08-20T14:23:01 IST" duration-ms="602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistIcon -->
+        <test-method signature="verifyOnlyDrawingsDisplayed()[pri:8, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:23:01 IST" name="verifyOnlyDrawingsDisplayed" description="DRAW_010 - Verify only drawing products displayed" finished-at="2026-08-20T14:23:01 IST" duration-ms="508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOnlyDrawingsDisplayed -->
+        <test-method signature="verifyArtworkClickAndDetails()[pri:9, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:23:01 IST" name="verifyArtworkClickAndDetails" description="DRAW_008 &amp; DRAW_009 - Click drawing &amp; Verify Product Details" finished-at="2026-08-20T14:23:03 IST" duration-ms="1728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkClickAndDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DrawingsTests@e4487af]" started-at="2026-08-20T14:23:03 IST" name="tearDown" finished-at="2026-08-20T14:23:04 IST" duration-ms="1248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DrawingsTests -->
+      <class name="tests.ProductDetailsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:27 IST" name="setUp" finished-at="2026-08-20T14:23:28 IST" duration-ms="1592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:28 IST" name="setupPage" finished-at="2026-08-20T14:23:31 IST" duration-ms="2707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPageLoadsAndUrl()[pri:1, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:31 IST" name="verifyPageLoadsAndUrl" description="PROD_001 &amp; PROD_011 - Verify Product Details page loads &amp; URL" finished-at="2026-08-20T14:23:31 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageLoadsAndUrl -->
+        <test-method signature="verifyProductName()[pri:2, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:31 IST" name="verifyProductName" description="PROD_002 - Verify product name" finished-at="2026-08-20T14:23:32 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductName -->
+        <test-method signature="verifyProductImage()[pri:3, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:32 IST" name="verifyProductImage" description="PROD_003 &amp; PROD_013 - Verify product image &amp; zoom" finished-at="2026-08-20T14:23:32 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductImage -->
+        <test-method signature="verifyProductPrice()[pri:4, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:32 IST" name="verifyProductPrice" description="PROD_004 - Verify product price" finished-at="2026-08-20T14:23:32 IST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPrice -->
+        <test-method signature="verifyArtistName()[pri:5, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:32 IST" name="verifyArtistName" description="PROD_005 - Verify artist name" finished-at="2026-08-20T14:23:33 IST" duration-ms="597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyArtworkCategory()[pri:6, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:33 IST" name="verifyArtworkCategory" description="PROD_006 - Verify artwork category" finished-at="2026-08-20T14:23:44 IST" duration-ms="10669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCategory -->
+        <test-method signature="verifyArtworkDescription()[pri:7, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:44 IST" name="verifyArtworkDescription" description="PROD_007 - Verify artwork description" finished-at="2026-08-20T14:23:44 IST" duration-ms="571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkDescription -->
+        <test-method signature="verifyWishlistButton()[pri:8, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:44 IST" name="verifyWishlistButton" description="PROD_008 - Verify wishlist" finished-at="2026-08-20T14:23:45 IST" duration-ms="607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistButton -->
+        <test-method signature="verifyShareFunctionality()[pri:9, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:45 IST" name="verifyShareFunctionality" description="PROD_009 - Verify share functionality" finished-at="2026-08-20T14:23:55 IST" duration-ms="10071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyShareFunctionality -->
+        <test-method signature="verifyContactArtist()[pri:10, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:55 IST" name="verifyContactArtist" description="PROD_010 - Verify contact artist" finished-at="2026-08-20T14:23:55 IST" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactArtist -->
+        <test-method signature="verifyBackNavigation()[pri:11, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:23:55 IST" name="verifyBackNavigation" description="PROD_012 - Verify back navigation" finished-at="2026-08-20T14:24:00 IST" duration-ms="4120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBackNavigation -->
+        <test-method signature="verifyInvalidProductBehavior()[pri:12, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:24:00 IST" name="verifyInvalidProductBehavior" description="PROD_014 &amp; PROD_015 - Verify missing product behavior &amp; invalid URL" finished-at="2026-08-20T14:24:10 IST" duration-ms="10845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidProductBehavior -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductDetailsTests@c86b9e3]" started-at="2026-08-20T14:24:10 IST" name="tearDown" finished-at="2026-08-20T14:24:12 IST" duration-ms="1132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ProductDetailsTests -->
+      <class name="tests.SellTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SellTests@6ab778a]" started-at="2026-08-20T14:29:35 IST" name="setUp" finished-at="2026-08-20T14:29:37 IST" duration-ms="1477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SellTests@6ab778a]" started-at="2026-08-20T14:29:37 IST" name="setupPage" finished-at="2026-08-20T14:29:37 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyArtworkUploadFlow()[pri:0, instance:tests.SellTests@6ab778a]" started-at="2026-08-20T14:29:37 IST" name="verifyArtworkUploadFlow" description="SELL_001 - Verify Sell Navigation, Login, Image Upload, Form Submission" finished-at="2026-08-20T14:30:03 IST" duration-ms="26129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkUploadFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SellTests@6ab778a]" started-at="2026-08-20T14:30:03 IST" name="tearDown" finished-at="2026-08-20T14:30:03 IST" duration-ms="579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SellTests -->
+      <class name="tests.ContactTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:26:56 IST" name="setUp" finished-at="2026-08-20T14:26:57 IST" duration-ms="885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:26:57 IST" name="setupPage" finished-at="2026-08-20T14:27:00 IST" duration-ms="2686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyContactHeading()[pri:1, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:00 IST" name="verifyContactHeading" description="CONT_001 - Verify Contact section/page" finished-at="2026-08-20T14:27:00 IST" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactHeading -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:00 IST" name="setupPage" finished-at="2026-08-20T14:27:01 IST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyEmailText()[pri:2, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:01 IST" name="verifyEmailText" description="CONT_002 - Verify email" finished-at="2026-08-20T14:27:01 IST" duration-ms="638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailText -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:01 IST" name="setupPage" finished-at="2026-08-20T14:27:01 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyWhatsappText()[pri:3, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:01 IST" name="verifyWhatsappText" description="CONT_003 - Verify WhatsApp" finished-at="2026-08-20T14:27:02 IST" duration-ms="636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhatsappText -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:02 IST" name="setupPage" finished-at="2026-08-20T14:27:02 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyLocationText()[pri:4, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:02 IST" name="verifyLocationText" description="CONT_004 - Verify location" finished-at="2026-08-20T14:27:03 IST" duration-ms="650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLocationText -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:03 IST" name="setupPage" finished-at="2026-08-20T14:27:03 IST" duration-ms="194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyEmailLink()[pri:5, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:03 IST" name="verifyEmailLink" description="CONT_005 - Verify email link" finished-at="2026-08-20T14:27:04 IST" duration-ms="594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailLink -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:04 IST" name="setupPage" finished-at="2026-08-20T14:27:04 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyWhatsappLink()[pri:6, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:04 IST" name="verifyWhatsappLink" description="CONT_006 - Verify WhatsApp link" finished-at="2026-08-20T14:27:05 IST" duration-ms="586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhatsappLink -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:05 IST" name="setupPage" finished-at="2026-08-20T14:27:05 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyContactFormPresence()[pri:7, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:05 IST" name="verifyContactFormPresence" description="CONT_007 - Verify contact form if available" finished-at="2026-08-20T14:27:05 IST" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactFormPresence -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:05 IST" name="setupPage" finished-at="2026-08-20T14:27:05 IST" duration-ms="194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyBlankFormSubmission()[pri:8, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:05 IST" name="verifyBlankFormSubmission" description="CONT_008 - Submit blank form" finished-at="2026-08-20T14:27:18 IST" duration-ms="12690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBlankFormSubmission -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:18 IST" name="setupPage" finished-at="2026-08-20T14:27:18 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyInvalidEmailFormSubmission()[pri:9, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:18 IST" name="verifyInvalidEmailFormSubmission" description="CONT_009 - Invalid email" finished-at="2026-08-20T14:27:32 IST" duration-ms="13921" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidEmailFormSubmission -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ContactTests@3af9c5b7]" started-at="2026-08-20T14:27:32 IST" name="tearDown" finished-at="2026-08-20T14:27:33 IST" duration-ms="544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ContactTests -->
+      <class name="tests.MeetTheArtistTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:20 IST" name="setUp" finished-at="2026-08-20T14:21:21 IST" duration-ms="1283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:21 IST" name="setupPage" finished-at="2026-08-20T14:21:24 IST" duration-ms="2392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyAllMajorSectionsVisible()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:24 IST" name="verifyAllMajorSectionsVisible" description="MTA_027 - Verify all major sections are visible" finished-at="2026-08-20T14:21:25 IST" duration-ms="1400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllMajorSectionsVisible -->
+        <test-method signature="verifyArtistName()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:25 IST" name="verifyArtistName" description="MTA_004 - Verify artist name is displayed" finished-at="2026-08-20T14:21:25 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyArtisticJourneySection()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:25 IST" name="verifyArtisticJourneySection" description="MTA_006 - Verify &#039;My Artistic Journey&#039; section" finished-at="2026-08-20T14:21:25 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtisticJourneySection -->
+        <test-method signature="verifyArtworkBenefits()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:25 IST" name="verifyArtworkBenefits" description="MTA_013 - Verify all artwork benefits" finished-at="2026-08-20T14:21:26 IST" duration-ms="652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkBenefits -->
+        <test-method signature="verifyBackToTop()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:26 IST" name="verifyBackToTop" description="MTA_023 - Verify Back to Top functionality" finished-at="2026-08-20T14:21:36 IST" duration-ms="10013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBackToTop -->
+        <test-method signature="verifyContactMeLink()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:36 IST" name="verifyContactMeLink" description="MTA_015 - Verify Contact Me link/button" finished-at="2026-08-20T14:21:36 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactMeLink -->
+        <test-method signature="verifyCopyright()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:36 IST" name="verifyCopyright" description="MTA_020 - Verify copyright year" finished-at="2026-08-20T14:21:36 IST" duration-ms="113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCopyright -->
+        <test-method signature="verifyCreativeProcessSection()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:36 IST" name="verifyCreativeProcessSection" description="MTA_009 - Verify &#039;My Creative Process&#039; section" finished-at="2026-08-20T14:21:37 IST" duration-ms="626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreativeProcessSection -->
+        <test-method signature="verifyCreativeProcessSteps()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:37 IST" name="verifyCreativeProcessSteps" description="MTA_010 - Verify 4 creative-process steps" finished-at="2026-08-20T14:21:37 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreativeProcessSteps -->
+        <test-method signature="verifyEmailLink()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:37 IST" name="verifyEmailLink" description="MTA_019 - Verify email information" finished-at="2026-08-20T14:21:37 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailLink -->
+        <test-method signature="verifyExplorePortfolioLink()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:37 IST" name="verifyExplorePortfolioLink" description="MTA_014 - Verify &#039;Explore My Portfolio&#039; link" finished-at="2026-08-20T14:21:37 IST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExplorePortfolioLink -->
+        <test-method signature="verifyExternalLinks()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:37 IST" name="verifyExternalLinks" description="MTA_030 - Verify external links open correctly" finished-at="2026-08-20T14:21:37 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExternalLinks -->
+        <test-method signature="verifyFooterNavigation()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:37 IST" name="verifyFooterNavigation" description="MTA_016 - Verify footer navigation links" finished-at="2026-08-20T14:21:38 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFooterNavigation -->
+        <test-method signature="verifyImagesLoad()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyImagesLoad" description="MTA_029 - Verify images load successfully, if present" finished-at="2026-08-20T14:21:38 IST" duration-ms="51" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyImagesLoad -->
+        <test-method signature="verifyIntroductionContent()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyIntroductionContent" description="MTA_005 - Verify artist introduction content" finished-at="2026-08-20T14:21:38 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyIntroductionContent -->
+        <test-method signature="verifyLogoNavigation()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyLogoNavigation" description="MTA_017 - Verify logo navigates to homepage" finished-at="2026-08-20T14:21:38 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogoNavigation -->
+        <test-method signature="verifyMainHeading()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyMainHeading" description="MTA_003 - Verify main heading &#039;Welcome to My Creative Journey&#039;" finished-at="2026-08-20T14:21:38 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainHeading -->
+        <test-method signature="verifyNoBrokenLinks()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyNoBrokenLinks" description="MTA_021 - Verify no broken internal links" finished-at="2026-08-20T14:21:38 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoBrokenLinks -->
+        <test-method signature="verifyNoHorizontalScrolling()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyNoHorizontalScrolling" description="MTA_028 - Verify no horizontal scrolling" finished-at="2026-08-20T14:21:38 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNoHorizontalScrolling -->
+        <test-method signature="verifyOnChrome()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyOnChrome" description="MTA_024 - Verify page on Chrome" finished-at="2026-08-20T14:21:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOnChrome -->
+        <test-method signature="verifyOnFirefox()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyOnFirefox" description="MTA_025 - Verify page on Firefox/Edge" finished-at="2026-08-20T14:21:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOnFirefox -->
+        <test-method signature="verifyPageOpensSuccessfully()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyPageOpensSuccessfully" description="MTA_001 - Verify Meet the Artist page opens successfully" finished-at="2026-08-20T14:21:38 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageOpensSuccessfully -->
+        <test-method signature="verifyPageScroll()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:38 IST" name="verifyPageScroll" description="MTA_022 - Verify page scroll behavior" finished-at="2026-08-20T14:21:41 IST" duration-ms="3065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageScroll -->
+        <test-method signature="verifyPageTitle()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:41 IST" name="verifyPageTitle" description="MTA_002 - Verify page title" finished-at="2026-08-20T14:21:41 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyPhilosophySection()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:41 IST" name="verifyPhilosophySection" description="MTA_011 - Verify &#039;My Philosophy&#039; section" finished-at="2026-08-20T14:21:41 IST" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPhilosophySection -->
+        <test-method signature="verifyResponsiveLayout()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:41 IST" name="verifyResponsiveLayout" description="MTA_026 - Verify responsive layout" finished-at="2026-08-20T14:21:42 IST" duration-ms="830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResponsiveLayout -->
+        <test-method signature="verifySpecialtiesSection()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:42 IST" name="verifySpecialtiesSection" description="MTA_007 - Verify &#039;My Specialties&#039; section" finished-at="2026-08-20T14:21:43 IST" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySpecialtiesSection -->
+        <test-method signature="verifySpecialtyItems()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:43 IST" name="verifySpecialtyItems" description="MTA_008 - Verify all specialty items" finished-at="2026-08-20T14:21:43 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySpecialtyItems -->
+        <test-method signature="verifyWhatsAppLink()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:43 IST" name="verifyWhatsAppLink" description="MTA_018 - Verify WhatsApp link" finished-at="2026-08-20T14:21:43 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhatsAppLink -->
+        <test-method signature="verifyWhyChooseSection()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:43 IST" name="verifyWhyChooseSection" description="MTA_012 - Verify &#039;Why Choose My Artwork?&#039; section" finished-at="2026-08-20T14:21:43 IST" duration-ms="114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWhyChooseSection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.MeetTheArtistTests@49e5f737]" started-at="2026-08-20T14:21:43 IST" name="tearDown" finished-at="2026-08-20T14:21:44 IST" duration-ms="887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.MeetTheArtistTests -->
+      <class name="tests.PaintingsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:36 IST" name="setUp" finished-at="2026-08-20T14:22:37 IST" duration-ms="1333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:37 IST" name="setupPage" finished-at="2026-08-20T14:22:41 IST" duration-ms="4091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyPageLoads()[pri:1, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:41 IST" name="verifyPageLoads" description="PAINT_001 - Verify Paintings page loads" finished-at="2026-08-20T14:22:41 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageLoads -->
+        <test-method signature="verifyPageTitle()[pri:2, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:41 IST" name="verifyPageTitle" description="PAINT_002 - Verify Painting heading" finished-at="2026-08-20T14:22:41 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyArtworkCards()[pri:3, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:41 IST" name="verifyArtworkCards" description="PAINT_003 - Verify painting cards" finished-at="2026-08-20T14:22:42 IST" duration-ms="596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkCards -->
+        <test-method signature="verifyArtworkImages()[pri:4, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:42 IST" name="verifyArtworkImages" description="PAINT_004 - Verify painting image" finished-at="2026-08-20T14:22:42 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkImages -->
+        <test-method signature="verifyArtworkName()[pri:5, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:42 IST" name="verifyArtworkName" description="PAINT_005 - Verify painting name" finished-at="2026-08-20T14:22:43 IST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkName -->
+        <test-method signature="verifyArtistName()[pri:6, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:43 IST" name="verifyArtistName" description="PAINT_006 - Verify artist name" finished-at="2026-08-20T14:22:44 IST" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtistName -->
+        <test-method signature="verifyArtworkPrice()[pri:7, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:44 IST" name="verifyArtworkPrice" description="PAINT_007 - Verify painting price" finished-at="2026-08-20T14:22:44 IST" duration-ms="559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkPrice -->
+        <test-method signature="verifyWishlistIcon()[pri:8, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:44 IST" name="verifyWishlistIcon" description="PAINT_008 - Verify wishlist" finished-at="2026-08-20T14:22:45 IST" duration-ms="573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWishlistIcon -->
+        <test-method signature="verifyOnlyPaintingsDisplayed()[pri:9, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:45 IST" name="verifyOnlyPaintingsDisplayed" description="PAINT_011 - Verify only painting products displayed" finished-at="2026-08-20T14:22:45 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOnlyPaintingsDisplayed -->
+        <test-method signature="verifyArtworkClickAndDetails()[pri:10, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:45 IST" name="verifyArtworkClickAndDetails" description="PAINT_009 &amp; PAINT_010 - Click painting &amp; Verify Product Details" finished-at="2026-08-20T14:22:47 IST" duration-ms="1755" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkClickAndDetails -->
+        <test-method signature="verifyNavigationBackToHome()[pri:11, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:47 IST" name="verifyNavigationBackToHome" description="PAINT_012 - Verify navigation back to Home" finished-at="2026-08-20T14:22:49 IST" duration-ms="2207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationBackToHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PaintingsTests@687e99d8]" started-at="2026-08-20T14:22:49 IST" name="tearDown" finished-at="2026-08-20T14:22:49 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PaintingsTests -->
+    </test> <!-- All Test Suites -->
+  </suite> <!-- Kinjal Art Automation Suite -->
+</testng-results>

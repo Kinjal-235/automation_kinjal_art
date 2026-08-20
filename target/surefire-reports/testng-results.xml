@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-20T13:56:57 IST" name="Surefire suite" finished-at="2026-08-20T13:57:49 IST" duration-ms="51438">
+    <groups>
+    </groups>
+    <test started-at="2026-08-20T13:56:57 IST" name="Surefire test" finished-at="2026-08-20T13:57:49 IST" duration-ms="51438">
+      <class name="tests.SellTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SellTests@75c072cb]" started-at="2026-08-20T13:56:57 IST" name="setUp" finished-at="2026-08-20T13:57:22 IST" duration-ms="24697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setupPage()[pri:0, instance:tests.SellTests@75c072cb]" started-at="2026-08-20T13:57:22 IST" name="setupPage" finished-at="2026-08-20T13:57:22 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupPage -->
+        <test-method signature="verifyArtworkUploadFlow()[pri:0, instance:tests.SellTests@75c072cb]" started-at="2026-08-20T13:57:22 IST" name="verifyArtworkUploadFlow" description="SELL_001 - Verify Sell Navigation, Login, Image Upload, Form Submission" finished-at="2026-08-20T13:57:48 IST" duration-ms="26449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyArtworkUploadFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SellTests@75c072cb]" started-at="2026-08-20T13:57:48 IST" name="tearDown" finished-at="2026-08-20T13:57:49 IST" duration-ms="236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SellTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

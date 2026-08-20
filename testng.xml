@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Kinjal Art Automation Suite" verbose="1">
+    <test name="All Test Suites">
+        <classes>
+            <class name="tests.HomePageTests"/>
+            <class name="tests.NavigationTests"/>
+            <class name="tests.MeetTheArtistTests"/>
+            <class name="tests.FreshCreationsTests"/>
+            <class name="tests.ArtworksTests"/>
+            <class name="tests.PaintingsTests"/>
+            <class name="tests.DrawingsTests"/>
+            <class name="tests.CraftsTests"/>
+            <class name="tests.ProductDetailsTests"/>
+            <class name="tests.NewsletterTests"/>
+            <class name="tests.ContactTests"/>
+            <class name="tests.SocialMediaTests"/>
+            <class name="tests.FooterTests"/>
+            <class name="tests.ResponsiveTests"/>
+            <class name="tests.WishlistE2ETests"/>
+            <class name="tests.NavigationE2ETests"/>
+            <class name="tests.SellTests"/>
+        </classes>
+    </test>
+</suite>

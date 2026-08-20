@@ -1,0 +1,1029 @@
+<html>
+<head>
+<title>TestNG:  All Test Suites</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>All Test Suites</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>180/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Aug 20 14:20:00 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>603 seconds (603187 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.NavigationTests.verifyDashboardLinkInProfileMenu()'><b>verifyDashboardLinkInProfileMenu</b><br>Test class: tests.NavigationTests<br>Test method: NAV_019 - Verify Dashboard link in User Profile menu</td>
+<td><div><pre>java.lang.AssertionError: Dashboard link is not displayed in the User Profile menu. expected [true] but found [false]
+	at tests.NavigationTests.verifyDashboardLinkInProfileMenu(NavigationTests.java:145)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1575407418", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1575407418'><pre>java.lang.AssertionError: Dashboard link is not displayed in the User Profile menu. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.NavigationTests.verifyDashboardLinkInProfileMenu(NavigationTests.java:145)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>21</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyCopyright()'><b>verifyCopyright</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_020 - Verify copyright year</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyNoBrokenLinks()'><b>verifyNoBrokenLinks</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_021 - Verify no broken internal links</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyPageTitle()'><b>verifyPageTitle</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_002 - Verify Painting heading</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyClickProductAndDetails()'><b>verifyClickProductAndDetails</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_010 & FRESH_011 - Click product & Verify product details</td>
+<td></td>
+<td>2</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyFooter()'><b>verifyFooter</b><br>Test class: tests.HomePageTests<br>Test method: HOME_028 - Verify footer</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyAllImagesLoaded()'><b>verifyAllImagesLoaded</b><br>Test class: tests.ArtworksTests<br>Test method: ART_017 - Verify image loading</td>
+<td></td>
+<td>9</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyPaintingsNavigation()'><b>verifyPaintingsNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_005 & NAV_006 - Click Paintings & Verify Paintings page opens</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyProductName()'><b>verifyProductName</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_002 - Verify product name</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyPageLoadsAndUrl()'><b>verifyPageLoadsAndUrl</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_001 & PROD_011 - Verify Product Details page loads & URL</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyWishlistIcon()'><b>verifyWishlistIcon</b><br>Test class: tests.ArtworksTests<br>Test method: ART_009 - Verify wishlist icon</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyBrowserHistoryButtons()'><b>verifyBrowserHistoryButtons</b><br>Test class: tests.NavigationTests<br>Test method: NAV_017 & NAV_018 - Verify browser Back button & Forward button</td>
+<td></td>
+<td>4</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyFooterNavigation()'><b>verifyFooterNavigation</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_016 - Verify footer navigation links</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyExternalLinks()'><b>verifyExternalLinks</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_030 - Verify external links open correctly</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyAllMajorSectionsVisible()'><b>verifyAllMajorSectionsVisible</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_027 - Verify all major sections are visible</td>
+<td></td>
+<td>1</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.NavigationE2ETests.verifyNavigationEndToEndFlow()'><b>verifyNavigationEndToEndFlow</b><br>Test class: tests.NavigationE2ETests<br>Test method: End-to-End: Navigate and Verify Artwork Details</td>
+<td></td>
+<td>12</td>
+<td>tests.NavigationE2ETests@37883b97</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyWishlistIcon()'><b>verifyWishlistIcon</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_007 - Verify wishlist</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkCount()'><b>verifyArtworkCount</b><br>Test class: tests.ArtworksTests<br>Test method: ART_013 - Verify artwork count</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyArtworkName()'><b>verifyArtworkName</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_004 - Verify craft name</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyProductPrice()'><b>verifyProductPrice</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_004 - Verify product price</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyDrawingsLink()'><b>verifyDrawingsLink</b><br>Test class: tests.FooterTests<br>Test method: FOOT_004 - Verify Drawings link</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyMainHeading()'><b>verifyMainHeading</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_003 - Verify main heading 'Welcome to My Creative Journey'</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyBackToTop()'><b>verifyBackToTop</b><br>Test class: tests.HomePageTests<br>Test method: HOME_029 - Verify Back to Top</td>
+<td></td>
+<td>4</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyXssString()'><b>verifyXssString</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_011 - XSS string</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyEmailLink()'><b>verifyEmailLink</b><br>Test class: tests.ContactTests<br>Test method: CONT_005 - Verify email link</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyOnChrome()'><b>verifyOnChrome</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_024 - Verify page on Chrome</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_005 - Verify artist name</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyArtworkClickAndDetails()'><b>verifyArtworkClickAndDetails</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_008 & CRAFT_009 - Click craft & Verify Product Details</td>
+<td></td>
+<td>3</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyStayUpdatedSection()'><b>verifyStayUpdatedSection</b><br>Test class: tests.HomePageTests<br>Test method: HOME_025 - Verify Stay Updated section</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyPageScroll()'><b>verifyPageScroll</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_022 - Verify page scroll behavior</td>
+<td></td>
+<td>3</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyBlankFormSubmission()'><b>verifyBlankFormSubmission</b><br>Test class: tests.ContactTests<br>Test method: CONT_008 - Submit blank form</td>
+<td></td>
+<td>12</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyProductImages()'><b>verifyProductImages</b><br>Test class: tests.HomePageTests<br>Test method: HOME_014 - Verify product images</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyPageTitle()'><b>verifyPageTitle</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_002 - Verify page title</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyArtworkClickAndDetails()'><b>verifyArtworkClickAndDetails</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_008 & DRAW_009 - Click drawing & Verify Product Details</td>
+<td></td>
+<td>1</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyInvalidEmail()'><b>verifyInvalidEmail</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_003 - Invalid email</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyArtworkBenefits()'><b>verifyArtworkBenefits</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_013 - Verify all artwork benefits</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyWishlistIcon()'><b>verifyWishlistIcon</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_009 - Verify wishlist icon</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_005 - Verify artist name</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyShareFunctionality()'><b>verifyShareFunctionality</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_009 - Verify share functionality</td>
+<td></td>
+<td>10</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyContactHeading()'><b>verifyContactHeading</b><br>Test class: tests.ContactTests<br>Test method: CONT_001 - Verify Contact section/page</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_007 - Verify artist</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkPrice()'><b>verifyArtworkPrice</b><br>Test class: tests.ArtworksTests<br>Test method: ART_007 - Verify artwork price</td>
+<td></td>
+<td>1</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_005 - Verify artist name</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyExploreCollectionBtn()'><b>verifyExploreCollectionBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_008 - Verify Explore Collection button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyProductImage()'><b>verifyProductImage</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_003 & PROD_013 - Verify product image & zoom</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyEmailText()'><b>verifyEmailText</b><br>Test class: tests.ContactTests<br>Test method: CONT_002 - Verify email</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyProductCards()'><b>verifyProductCards</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_002 - Verify product cards</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_006 - Verify artist name</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyStartSellingNavigation()'><b>verifyStartSellingNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_013 & NAV_014 - Click Start Selling & Verify Start Selling page</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyLocationText()'><b>verifyLocationText</b><br>Test class: tests.FooterTests<br>Test method: FOOT_008 - Verify location</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyArtworkPrice()'><b>verifyArtworkPrice</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_006 - Verify craft price</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyAllArtworksLink()'><b>verifyAllArtworksLink</b><br>Test class: tests.FooterTests<br>Test method: FOOT_002 - Verify All Artworks link</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyOnlyDrawingsDisplayed()'><b>verifyOnlyDrawingsDisplayed</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_010 - Verify only drawing products displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.ResponsiveTests.verifyLayoutAcrossViewports()'><b>verifyLayoutAcrossViewports</b><br>Test class: tests.ResponsiveTests<br>Test method: RESP_001 to RESP_014 - Verify layout and components across multiple viewports<br>Parameters: Tablet 768x1024, 768, 1024</td>
+<td></td>
+<td>7</td>
+<td>tests.ResponsiveTests@4c309d4d</td></tr>
+<tr>
+<td title='tests.SocialMediaTests.verifyWhatsappRedirection()'><b>verifyWhatsappRedirection</b><br>Test class: tests.SocialMediaTests<br>Test method: SOC_001 - Verify WhatsApp redirection and message configuration</td>
+<td></td>
+<td>4</td>
+<td>tests.SocialMediaTests@37271612</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifySubscribeBtn()'><b>verifySubscribeBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_027 - Verify Subscribe button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkImages()'><b>verifyArtworkImages</b><br>Test class: tests.ArtworksTests<br>Test method: ART_004 - Verify artwork image</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyLovedByCollectorsSection()'><b>verifyLovedByCollectorsSection</b><br>Test class: tests.HomePageTests<br>Test method: HOME_020 - Verify Loved by Collectors section</td>
+<td></td>
+<td>1</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyPrice()'><b>verifyPrice</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_008 - Verify price</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyPageLoads()'><b>verifyPageLoads</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_001 - Verify Paintings page loads</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyWishlistIcons()'><b>verifyWishlistIcons</b><br>Test class: tests.HomePageTests<br>Test method: HOME_018 - Verify wishlist icons</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyPencilSketch()'><b>verifyPencilSketch</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_005 - Verify Pencil Sketch</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyArtworkImages()'><b>verifyArtworkImages</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_003 & CRAFT_011 - Verify craft image & Verify image loading</td>
+<td></td>
+<td>2</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyImagesLoad()'><b>verifyImagesLoad</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_029 - Verify images load successfully, if present</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.SocialMediaTests.verifyInstagramRedirection()'><b>verifyInstagramRedirection</b><br>Test class: tests.SocialMediaTests<br>Test method: SOC_002 - Verify Instagram redirection and profile page</td>
+<td></td>
+<td>4</td>
+<td>tests.SocialMediaTests@37271612</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyCraftsBtn()'><b>verifyCraftsBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_011 - Verify Crafts button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyLogoDisplayed()'><b>verifyLogoDisplayed</b><br>Test class: tests.HomePageTests<br>Test method: HOME_004 - Verify Kinjal's Art logo is displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyMainHeading()'><b>verifyMainHeading</b><br>Test class: tests.HomePageTests<br>Test method: HOME_006 - Verify main heading is displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyDrawingsNavigation()'><b>verifyDrawingsNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_007 & NAV_008 - Click Drawings & Verify Drawings page opens</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyDrawingsBtn()'><b>verifyDrawingsBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_009 - Verify Drawings button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyNewsletterEmail()'><b>verifyNewsletterEmail</b><br>Test class: tests.HomePageTests<br>Test method: HOME_026 - Verify newsletter email field</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyWhatsAppLink()'><b>verifyWhatsAppLink</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_018 - Verify WhatsApp link</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyArtworkPrice()'><b>verifyArtworkPrice</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_006 - Verify drawing price</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyLocationText()'><b>verifyLocationText</b><br>Test class: tests.ContactTests<br>Test method: CONT_004 - Verify location</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyFaqSection()'><b>verifyFaqSection</b><br>Test class: tests.HomePageTests<br>Test method: HOME_022 - Verify FAQ section</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyArtistNames()'><b>verifyArtistNames</b><br>Test class: tests.HomePageTests<br>Test method: HOME_016 - Verify artist names</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyLogoNavigation()'><b>verifyLogoNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_001 & NAV_002 - Click Kinjal's Art logo & Verify logo redirects to Home</td>
+<td></td>
+<td>4</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyFooterDisplayed()'><b>verifyFooterDisplayed</b><br>Test class: tests.FooterTests<br>Test method: FOOT_001 - Verify footer displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyStartSellingSection()'><b>verifyStartSellingSection</b><br>Test class: tests.HomePageTests<br>Test method: HOME_023 - Verify Start Selling section</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyPageTitle()'><b>verifyPageTitle</b><br>Test class: tests.ArtworksTests<br>Test method: ART_002 - Verify page title</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyProductPrices()'><b>verifyProductPrices</b><br>Test class: tests.HomePageTests<br>Test method: HOME_017 - Verify product prices</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyMissingAtSymbol()'><b>verifyMissingAtSymbol</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_004 - Missing @</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyExploreCollectionNavigation()'><b>verifyExploreCollectionNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_011 & NAV_012 - Click Explore Collection & Verify Explore Collection opens correct page</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyOnlyCraftsDisplayed()'><b>verifyOnlyCraftsDisplayed</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_010 - Verify only craft products displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkCards()'><b>verifyArtworkCards</b><br>Test class: tests.ArtworksTests<br>Test method: ART_003 - Verify artwork cards</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyInvalidEmailFormSubmission()'><b>verifyInvalidEmailFormSubmission</b><br>Test class: tests.ContactTests<br>Test method: CONT_009 - Invalid email</td>
+<td></td>
+<td>13</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyPhilosophySection()'><b>verifyPhilosophySection</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_011 - Verify 'My Philosophy' section</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyFreshCreationsHeading()'><b>verifyFreshCreationsHeading</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_001 - Verify Fresh Creations heading</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_004 - Verify artist name is displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyFreshCreationsSection()'><b>verifyFreshCreationsSection</b><br>Test class: tests.HomePageTests<br>Test method: HOME_012 - Verify Fresh Creations section</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyPageOpensSuccessfully()'><b>verifyPageOpensSuccessfully</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_001 - Verify Meet the Artist page opens successfully</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyOnlyPaintingsDisplayed()'><b>verifyOnlyPaintingsDisplayed</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_011 - Verify only painting products displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyContactArtist()'><b>verifyContactArtist</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_010 - Verify contact artist</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifySqlInjection()'><b>verifySqlInjection</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_010 - SQL injection string</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyAllLinksHaveValidHref()'><b>verifyAllLinksHaveValidHref</b><br>Test class: tests.NavigationTests<br>Test method: NAV_015 - Verify all navigation links have valid href</td>
+<td></td>
+<td>1</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyVeryLongEmail()'><b>verifyVeryLongEmail</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_009 - Very long email</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyPageLoads()'><b>verifyPageLoads</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_001 - Verify Crafts page loads</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.ResponsiveTests.verifyLayoutAcrossViewports()'><b>verifyLayoutAcrossViewports</b><br>Test class: tests.ResponsiveTests<br>Test method: RESP_001 to RESP_014 - Verify layout and components across multiple viewports<br>Parameters: Desktop 1920x1080, 1920, 1080</td>
+<td></td>
+<td>8</td>
+<td>tests.ResponsiveTests@4c309d4d</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyPaintingsBtn()'><b>verifyPaintingsBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_010 - Verify Paintings button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyWhatsappText()'><b>verifyWhatsappText</b><br>Test class: tests.ContactTests<br>Test method: CONT_003 - Verify WhatsApp</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyBottelDecoration()'><b>verifyBottelDecoration</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_003 - Verify Bottel Decoration</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.SocialMediaTests.verifyPinterestRedirection()'><b>verifyPinterestRedirection</b><br>Test class: tests.SocialMediaTests<br>Test method: SOC_003 - Verify Pinterest redirection and profile page</td>
+<td></td>
+<td>4</td>
+<td>tests.SocialMediaTests@37271612</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyWishlistIcon()'><b>verifyWishlistIcon</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_007 - Verify wishlist</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyArtworkDescription()'><b>verifyArtworkDescription</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_007 - Verify artwork description</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyArtisticJourneySection()'><b>verifyArtisticJourneySection</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_006 - Verify 'My Artistic Journey' section</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkCategory()'><b>verifyArtworkCategory</b><br>Test class: tests.ArtworksTests<br>Test method: ART_008 - Verify category</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyArtworkImages()'><b>verifyArtworkImages</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_004 - Verify painting image</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyArtworkName()'><b>verifyArtworkName</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_004 - Verify drawing name</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyPagination()'><b>verifyPagination</b><br>Test class: tests.ArtworksTests<br>Test method: ART_015 - Verify pagination/load-more if available</td>
+<td></td>
+<td>10</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyContactFormPresence()'><b>verifyContactFormPresence</b><br>Test class: tests.ContactTests<br>Test method: CONT_007 - Verify contact form if available</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifySpecialtyItems()'><b>verifySpecialtyItems</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_008 - Verify all specialty items</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifySpecialCharacters()'><b>verifySpecialCharacters</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_008 - Special characters</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyUppercaseSubscription()'><b>verifyUppercaseSubscription</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_001 - Subscribe using uppercase email</td>
+<td></td>
+<td>13</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.ResponsiveTests.verifyLayoutAcrossViewports()'><b>verifyLayoutAcrossViewports</b><br>Test class: tests.ResponsiveTests<br>Test method: RESP_001 to RESP_014 - Verify layout and components across multiple viewports<br>Parameters: Mobile 390x844, 390, 844</td>
+<td></td>
+<td>8</td>
+<td>tests.ResponsiveTests@4c309d4d</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyNavigationAfterRefresh()'><b>verifyNavigationAfterRefresh</b><br>Test class: tests.NavigationTests<br>Test method: NAV_016 - Verify navigation after browser refresh</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyCraftsNavigation()'><b>verifyCraftsNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_009 & NAV_010 - Click Crafts & Verify Crafts page opens</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifySpacesInEmail()'><b>verifySpacesInEmail</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_007 - Spaces in email</td>
+<td></td>
+<td>14</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyCreativeProcessSection()'><b>verifyCreativeProcessSection</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_009 - Verify 'My Creative Process' section</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyPageTitle()'><b>verifyPageTitle</b><br>Test class: tests.HomePageTests<br>Test method: HOME_003 - Verify page title</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ContactTests.verifyWhatsappLink()'><b>verifyWhatsappLink</b><br>Test class: tests.ContactTests<br>Test method: CONT_006 - Verify WhatsApp link</td>
+<td></td>
+<td>0</td>
+<td>tests.ContactTests@3af9c5b7</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyBackToTop()'><b>verifyBackToTop</b><br>Test class: tests.FooterTests<br>Test method: FOOT_010 - Verify Back to Top</td>
+<td></td>
+<td>3</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkClickAndDetails()'><b>verifyArtworkClickAndDetails</b><br>Test class: tests.ArtworksTests<br>Test method: ART_010 & ART_011 - Click artwork card & Verify Product Details page</td>
+<td></td>
+<td>2</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyWhyChooseSection()'><b>verifyWhyChooseSection</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_012 - Verify 'Why Choose My Artwork?' section</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyViewAllBtn()'><b>verifyViewAllBtn</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_012 - Verify View All</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyProductCategory()'><b>verifyProductCategory</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_006 - Verify product category</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyTestimonials()'><b>verifyTestimonials</b><br>Test class: tests.HomePageTests<br>Test method: HOME_021 - Verify testimonials</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyNoDuplicateArtworks()'><b>verifyNoDuplicateArtworks</b><br>Test class: tests.ArtworksTests<br>Test method: ART_016 - Verify no duplicate artwork unexpectedly displayed</td>
+<td></td>
+<td>1</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyNoBrokenImages()'><b>verifyNoBrokenImages</b><br>Test class: tests.ArtworksTests<br>Test method: ART_018 - Verify broken image is not displayed</td>
+<td></td>
+<td>4</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyExplorePortfolioLink()'><b>verifyExplorePortfolioLink</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_014 - Verify 'Explore My Portfolio' link</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyDescription()'><b>verifyDescription</b><br>Test class: tests.HomePageTests<br>Test method: HOME_007 - Verify homepage description</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyCopyright()'><b>verifyCopyright</b><br>Test class: tests.FooterTests<br>Test method: FOOT_009 - Verify copyright</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyPageLoads()'><b>verifyPageLoads</b><br>Test class: tests.ArtworksTests<br>Test method: ART_001 - Verify All Artworks page loads</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtworkName()'><b>verifyArtworkName</b><br>Test class: tests.ArtworksTests<br>Test method: ART_005 - Verify artwork name</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyResponsiveLayout()'><b>verifyResponsiveLayout</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_026 - Verify responsive layout</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyLogoNavigation()'><b>verifyLogoNavigation</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_017 - Verify logo navigates to homepage</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyArtworkPrice()'><b>verifyArtworkPrice</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_007 - Verify painting price</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyCraftsLink()'><b>verifyCraftsLink</b><br>Test class: tests.FooterTests<br>Test method: FOOT_005 - Verify Crafts link</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyBlankEmail()'><b>verifyBlankEmail</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_002 - Blank email</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyArtistName()'><b>verifyArtistName</b><br>Test class: tests.ArtworksTests<br>Test method: ART_006 - Verify artist name</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyMissingUsername()'><b>verifyMissingUsername</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_006 - Missing username</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyBackToTop()'><b>verifyBackToTop</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_023 - Verify Back to Top functionality</td>
+<td></td>
+<td>10</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyLeadingTrailingSpaces()'><b>verifyLeadingTrailingSpaces</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_012 - Leading/trailing spaces</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.FreshCreationsTests.verifyMirrorWork()'><b>verifyMirrorWork</b><br>Test class: tests.FreshCreationsTests<br>Test method: FRESH_004 - Verify Mirror Work</td>
+<td></td>
+<td>0</td>
+<td>tests.FreshCreationsTests@5c671d7f</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyNoHorizontalScrolling()'><b>verifyNoHorizontalScrolling</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_028 - Verify no horizontal scrolling</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyBackNavigation()'><b>verifyBackNavigation</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_012 - Verify back navigation</td>
+<td></td>
+<td>4</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyArtworkCategory()'><b>verifyArtworkCategory</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_006 - Verify artwork category</td>
+<td></td>
+<td>10</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ResponsiveTests.verifyLayoutAcrossViewports()'><b>verifyLayoutAcrossViewports</b><br>Test class: tests.ResponsiveTests<br>Test method: RESP_001 to RESP_014 - Verify layout and components across multiple viewports<br>Parameters: Desktop 1366x768, 1366, 768</td>
+<td></td>
+<td>8</td>
+<td>tests.ResponsiveTests@4c309d4d</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyEmailLink()'><b>verifyEmailLink</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_019 - Verify email information</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyLogoClickable()'><b>verifyLogoClickable</b><br>Test class: tests.HomePageTests<br>Test method: HOME_005 - Verify logo is clickable</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.ResponsiveTests.verifyButtonsAccessibleOnMobile()'><b>verifyButtonsAccessibleOnMobile</b><br>Test class: tests.ResponsiveTests<br>Test method: RESP_015 - Verify buttons accessible on mobile</td>
+<td></td>
+<td>11</td>
+<td>tests.ResponsiveTests@4c309d4d</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyInvalidProductBehavior()'><b>verifyInvalidProductBehavior</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_014 & PROD_015 - Verify missing product behavior & invalid URL</td>
+<td></td>
+<td>10</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyEmailText()'><b>verifyEmailText</b><br>Test class: tests.FooterTests<br>Test method: FOOT_006 - Verify email</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.NavigationTests.verifyAllArtworksNavigation()'><b>verifyAllArtworksNavigation</b><br>Test class: tests.NavigationTests<br>Test method: NAV_003 & NAV_004 - Click All Artworks & Verify All Artworks page opens</td>
+<td></td>
+<td>2</td>
+<td>tests.NavigationTests@445b295b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifySpecialtiesSection()'><b>verifySpecialtiesSection</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_007 - Verify 'My Specialties' section</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyArtworkClickAndDetails()'><b>verifyArtworkClickAndDetails</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_009 & PAINT_010 - Click painting & Verify Product Details</td>
+<td></td>
+<td>1</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyNavigationBackToHome()'><b>verifyNavigationBackToHome</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_012 - Verify navigation back to Home</td>
+<td></td>
+<td>2</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyPaintingsLink()'><b>verifyPaintingsLink</b><br>Test class: tests.FooterTests<br>Test method: FOOT_003 - Verify Paintings link</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyCreativeProcessSteps()'><b>verifyCreativeProcessSteps</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_010 - Verify 4 creative-process steps</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.NewsletterTests.verifyMissingDomain()'><b>verifyMissingDomain</b><br>Test class: tests.NewsletterTests<br>Test method: NEWS_005 - Missing domain</td>
+<td></td>
+<td>12</td>
+<td>tests.NewsletterTests@10aa41f2</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyViewAllBtn()'><b>verifyViewAllBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_019 - Verify View All button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyProductNames()'><b>verifyProductNames</b><br>Test class: tests.HomePageTests<br>Test method: HOME_015 - Verify product names</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyProductsDisplayed()'><b>verifyProductsDisplayed</b><br>Test class: tests.HomePageTests<br>Test method: HOME_013 - Verify Fresh Creations products are displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.CraftsTests.verifyArtworkCards()'><b>verifyArtworkCards</b><br>Test class: tests.CraftsTests<br>Test method: CRAFT_002 - Verify craft cards</td>
+<td></td>
+<td>0</td>
+<td>tests.CraftsTests@6aaceffd</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyArtworkCards()'><b>verifyArtworkCards</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_003 - Verify painting cards</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyHomepageLoads()'><b>verifyHomepageLoads</b><br>Test class: tests.HomePageTests<br>Test method: HOME_001 - Verify homepage loads successfully</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyOnFirefox()'><b>verifyOnFirefox</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_025 - Verify page on Firefox/Edge</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyPageLoads()'><b>verifyPageLoads</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_001 - Verify Drawings page loads</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyArtworkImages()'><b>verifyArtworkImages</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_003 & DRAW_011 - Verify drawing image & Verify image loading</td>
+<td></td>
+<td>2</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.DrawingsTests.verifyArtworkCards()'><b>verifyArtworkCards</b><br>Test class: tests.DrawingsTests<br>Test method: DRAW_002 - Verify drawing cards</td>
+<td></td>
+<td>0</td>
+<td>tests.DrawingsTests@e4487af</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyMultipleArtworks()'><b>verifyMultipleArtworks</b><br>Test class: tests.ArtworksTests<br>Test method: ART_012 - Verify multiple artworks</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyContactMeLink()'><b>verifyContactMeLink</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_015 - Verify Contact Me link/button</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.WishlistE2ETests.verifyWishlistEndToEndFlow()'><b>verifyWishlistEndToEndFlow</b><br>Test class: tests.WishlistE2ETests<br>Test method: End-to-End: Add to Wishlist and Remove</td>
+<td></td>
+<td>23</td>
+<td>tests.WishlistE2ETests@38102d01</td></tr>
+<tr>
+<td title='tests.MeetTheArtistTests.verifyIntroductionContent()'><b>verifyIntroductionContent</b><br>Test class: tests.MeetTheArtistTests<br>Test method: MTA_005 - Verify artist introduction content</td>
+<td></td>
+<td>0</td>
+<td>tests.MeetTheArtistTests@49e5f737</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyHomepageURL()'><b>verifyHomepageURL</b><br>Test class: tests.HomePageTests<br>Test method: HOME_002 - Verify homepage URL</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.FooterTests.verifyWhatsappText()'><b>verifyWhatsappText</b><br>Test class: tests.FooterTests<br>Test method: FOOT_007 - Verify WhatsApp</td>
+<td></td>
+<td>0</td>
+<td>tests.FooterTests@ed7f8b4</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyWishlistIcon()'><b>verifyWishlistIcon</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_008 - Verify wishlist</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+<tr>
+<td title='tests.ProductDetailsTests.verifyWishlistButton()'><b>verifyWishlistButton</b><br>Test class: tests.ProductDetailsTests<br>Test method: PROD_008 - Verify wishlist</td>
+<td></td>
+<td>0</td>
+<td>tests.ProductDetailsTests@c86b9e3</td></tr>
+<tr>
+<td title='tests.ArtworksTests.verifyViewAllFunctionality()'><b>verifyViewAllFunctionality</b><br>Test class: tests.ArtworksTests<br>Test method: ART_014 - Verify View All functionality</td>
+<td></td>
+<td>0</td>
+<td>tests.ArtworksTests@757277dc</td></tr>
+<tr>
+<td title='tests.HomePageTests.verifyStartSellingBtn()'><b>verifyStartSellingBtn</b><br>Test class: tests.HomePageTests<br>Test method: HOME_024 - Verify Start Selling button</td>
+<td></td>
+<td>0</td>
+<td>tests.HomePageTests@7ee8290b</td></tr>
+<tr>
+<td title='tests.SellTests.verifyArtworkUploadFlow()'><b>verifyArtworkUploadFlow</b><br>Test class: tests.SellTests<br>Test method: SELL_001 - Verify Sell Navigation, Login, Image Upload, Form Submission</td>
+<td></td>
+<td>26</td>
+<td>tests.SellTests@6ab778a</td></tr>
+<tr>
+<td title='tests.PaintingsTests.verifyArtworkName()'><b>verifyArtworkName</b><br>Test class: tests.PaintingsTests<br>Test method: PAINT_005 - Verify painting name</td>
+<td></td>
+<td>0</td>
+<td>tests.PaintingsTests@687e99d8</td></tr>
+</table><p>
+</body>
+</html>
